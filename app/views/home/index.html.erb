@@ -1,0 +1,21 @@
+<div class="mx-auto max-w-2xl p-6">
+  <h1 class="text-3xl font-bold tracking-tight">Webapp</h1>
+
+  <% if user_signed_in? %>
+    <p class="mt-4 text-slate-700">
+      Signed in as <span class="font-semibold"><%= current_user.email %></span>
+    </p>
+
+    <div class="mt-6 flex gap-3">
+      <%= link_to "Edit account", edit_user_registration_path, class: "rounded bg-slate-900 px-4 py-2 text-white" %>
+      <%= button_to "Log out", destroy_user_session_path, method: :delete, class: "rounded border border-slate-300 px-4 py-2" %>
+    </div>
+  <% else %>
+    <p class="mt-4 text-slate-700">You are not signed in.</p>
+
+    <div class="mt-6 flex gap-3">
+      <%= link_to "Sign up", new_user_registration_path, class: "rounded bg-slate-900 px-4 py-2 text-white" %>
+      <%= link_to "Log in", new_user_session_path, class: "rounded border border-slate-300 px-4 py-2" %>
+    </div>
+  <% end %>
+</div>
