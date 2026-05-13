@@ -18,7 +18,7 @@ gem "tailwindcss-rails"
 gem "jbuilder"
 
 # MongoDB ODM
-gem "mongoid", "~> 9.0"
+gem "mongoid", "~> 9.1"
 
 # Authentication (Mongoid adapter)
 gem "devise"
